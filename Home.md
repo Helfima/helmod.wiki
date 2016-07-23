@@ -9,6 +9,7 @@ This mod is an assistant to anticipate building your base.
 * Calculate the number of factory
 * Calculate the number of beacon
 * Use the module effect to compute
+* Recipe can be disabled (interrupt the recurse calculate)
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024126.png)
 
