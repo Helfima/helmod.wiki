@@ -8,6 +8,7 @@ This mod is an assistant to anticipate building your base.
 * Recursively search all recipes
 * Calculate the number of factory
 * Calculate the number of beacon
+* Calculate the necessary power
 * Use the module effect to compute
 * Recipe can be disabled (interrupt the recurse calculate)
 
