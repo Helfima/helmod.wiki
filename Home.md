@@ -14,6 +14,10 @@ This mod is an assistant to anticipate building your base.
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/data-tab.png)
 
+# Options
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/options-panel.png)
+
 # Add recipe
 Use Planner button to open display
 
@@ -23,7 +27,7 @@ Click on Add button to open Recipe selector
 
 Choose a recipe and see the result in Data tab
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024216.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/data-tab.png)
 
 # Edit recipe
 Set a value in the product and click Update to save
