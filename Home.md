@@ -12,7 +12,7 @@ This mod is an assistant to anticipate building your base.
 * Use the module effect to compute
 * Recipe can be disabled (interrupt the recurse calculate)
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024126.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/data-tab.png)
 
 # Add recipe
 Use Planner button to open display
