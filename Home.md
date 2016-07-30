@@ -32,12 +32,12 @@ Click on Delete to delete
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024237.png)
 
-# Disable recipe
-Click on recipe in the first colonne of Data tab
+# Recipe edition
+Click on recipe, factory or beacon of Data tab
 
 Click on checkbox to disable recipe
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024255.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-edition.png)
 
 # Factory edition
 
