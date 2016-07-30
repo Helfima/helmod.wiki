@@ -18,6 +18,9 @@ This mod is an assistant to anticipate building your base.
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/options-panel.png)
 
+In the data table section, choose column to diplay in the data table (to debug)
+Loop limit stop the recursive search recipe if necessary
+
 # Add recipe
 Use Planner button to open display
 
