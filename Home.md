@@ -41,24 +41,22 @@ Click on checkbox to disable recipe
 
 # Factory edition
 
-In the first section
+In the factory section
 
 * Choose the factory category if u can
 
 * Select the factory in the first list
 
-In the second section
+In the actived modules section
 
-* Modify the default settings and click update to save
+* Choose the modules to remove
 
-In the last section
+In the modules list section
 
-* Choose the modules. the module number can exceeded the "Module Slots" value
-
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024312.png)
+* Choose the modules to add
 
 # Beacon edition
-In the first section
+In the beacon section
 
 * Choose the beacon category if u can
 
@@ -71,14 +69,19 @@ In the second section
 - Combo: The number of beacon affecting a factory
 - Factory: The factory/beacon number, to compute the number of beacon
 
-In the last section
+In the actived modules section
 
-* Choose the modules. the module number can exceeded the "Module Slots" value
+* Choose the modules to remove
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024331.png)
+In the modules list section
+
+* Choose the modules to add
+
+# Summary tab
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/summary-tab.png)
 
 # Resources tab
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024412.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/resources-tab.png)
 
 # Disable recipe tab
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024429.png)
