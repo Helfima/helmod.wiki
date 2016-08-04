@@ -13,7 +13,7 @@ This mod is an assistant to anticipate building your base.
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-sample.png)
 
-# Convension
+# Convention
 
 * Text button = Action
 
@@ -102,7 +102,7 @@ In the factory section
 
 * If u don't see the factory, check model option filter in the Options settings to display all
 
-* Choose the factory category if u can
+* Choose the factory category if u can, the choice is remembered the next time you get this recipe
 
 * Select the factory in the first list
 
@@ -119,7 +119,7 @@ In the beacon section
 
 * If u don't see the beacon, check model option filter in the Options settings to display all
 
-* Choose the beacon category if u can
+* Choose the beacon category if u can, the choice is remembered the next time you get this recipe
 
 * Select the beacon in the first list
 
