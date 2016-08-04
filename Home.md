@@ -64,6 +64,8 @@ Click the corresponding yellow icon.
 
 Continue to add the recipes
 
+If the ingredient is produced by several recipe, it is necessary to add the recipe manually via the recipe selector
+
 #Management Prodcution Block
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto2.png)
