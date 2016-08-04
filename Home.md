@@ -61,11 +61,17 @@ Continue to add the recipes
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto2.png)
 
 Some buttons appear to block production manager
+
 X To delete a recipe
+
 D To down the recipe
+
 U To up the recipe
 
+to get a good result, primary products of the block must be with a larger index than their corresponding ingredients.
+The calculation part of the overhead product, the ingredient calculation values of the same recipe and affects the amount product underneath and then switches to the lower recipe.
 
+In the current state, it is best to have only one product in output
 
 # Recipe edition
 Click on recipe, factory or beacon of Data tab
