@@ -72,11 +72,11 @@ If the ingredient is produced by several recipe, it is necessary to add the reci
 
 Some buttons appear to block production manager
 
-* X = To delete a recipe
+* X = Delete a recipe
 
-* D = To down the recipe
+* D = Down the recipe
 
-* U = To up the recipe
+* U = Up the recipe
 
 To get a good result, primary products of the block must be with a larger index than their corresponding ingredients consumed in the block.
 The calculation part of the overhead product, the ingredient calculation values of the same recipe with the recipe coefficients, plant and beacon and affects the amount product underneath and then switches to the lower recipe.
