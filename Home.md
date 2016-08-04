@@ -4,15 +4,14 @@ This mod is an assistant to anticipate building your base.
 
 # Description
 
-* Base time is 1 mn
-* Recursively search all recipes
+* Base time is 1m, 5m, 10m, 30m, 1h
+* Production line/block builder
 * Calculate the number of factory
 * Calculate the number of beacon
 * Calculate the necessary power
 * Use the module effect to compute
-* Recipe can be disabled (interrupt the recurse calculate)
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/data-tab.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-sample.png)
 
 # Options
 
