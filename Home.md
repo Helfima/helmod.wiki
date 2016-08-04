@@ -19,30 +19,27 @@ This mod is an assistant to anticipate building your base.
 
 In the data table section, choose column to display in the data table (to debug)
 
-Loop limit stop the recursive search recipe if necessary
+Choose actived filter for recipes edition panel
 
 # Add recipe
 Use Planner button to open display
 
-Click on Add button to open Recipe selector
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-start.png)
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024152.png)
+Click on Add Production Block button to open Production Block Tab
 
-Choose a recipe and see the result in Data tab
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-start.png)
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/data-tab.png)
+Click on Add a recipe to open Recipe selector
 
-# Edit recipe
-Set a value in the product and click Update to save
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-selector.png)
 
-Click on Delete to delete
+Choose a recipe and see the result in Production Block tab
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024237.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-add.png)
 
 # Recipe edition
 Click on recipe, factory or beacon of Data tab
-
-Click on checkbox to disable recipe
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-edition.png)
 
@@ -90,7 +87,5 @@ In the modules list section
 # Resources tab
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/resources-tab.png)
 
-# Disable recipe tab
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/2016-07-23_024429.png)
 
 
