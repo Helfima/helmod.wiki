@@ -48,11 +48,11 @@ Choose a recipe and see the result in Production Block tab
 
 Now the first recipe pilot the block, it can not be deleted or moved in the list.
 
-To remove the block must be removed in the Production Line tab.
+* To remove the block must be removed in the Production Line tab.
 
-To add the ingredients just use the corresponding yellow icon.
+* To add the ingredients just use the corresponding yellow icon.
 
-To specify a quantity of production, just use the corresponding icon in the output.
+* To specify a quantity of production, just use the corresponding icon in the output.
 
 # Add recipe the next recipe
 
@@ -72,11 +72,11 @@ If the ingredient is produced by several recipe, it is necessary to add the reci
 
 Some buttons appear to block production manager
 
-X To delete a recipe
+* X = To delete a recipe
 
-D To down the recipe
+* D = To down the recipe
 
-U To up the recipe
+* U = To up the recipe
 
 To get a good result, primary products of the block must be with a larger index than their corresponding ingredients consumed in the block.
 The calculation part of the overhead product, the ingredient calculation values of the same recipe with the recipe coefficients, plant and beacon and affects the amount product underneath and then switches to the lower recipe.
