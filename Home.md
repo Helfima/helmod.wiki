@@ -54,6 +54,19 @@ Click the corresponding yellow icon.
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto.png)
 
+Continue to add the recipes
+
+#Management Prodcution Block
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto2.png)
+
+Some buttons appear to block production manager
+X To delete a recipe
+D To down the recipe
+U To up the recipe
+
+
+
 # Recipe edition
 Click on recipe, factory or beacon of Data tab
 
