@@ -46,6 +46,14 @@ To add the ingredients just use the corresponding yellow icon.
 
 To specify a quantity of production, just use the corresponding icon in the output.
 
+# Add recipe the next recipe
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-add.png)
+
+Click the corresponding yellow icon.
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto.png)
+
 # Recipe edition
 Click on recipe, factory or beacon of Data tab
 
