@@ -68,19 +68,21 @@ D To down the recipe
 
 U To up the recipe
 
-to get a good result, primary products of the block must be with a larger index than their corresponding ingredients.
-The calculation part of the overhead product, the ingredient calculation values of the same recipe and affects the amount product underneath and then switches to the lower recipe.
+To get a good result, primary products of the block must be with a larger index than their corresponding ingredients consumed in the block.
+The calculation part of the overhead product, the ingredient calculation values of the same recipe with the recipe coefficients, plant and beacon and affects the amount product underneath and then switches to the lower recipe.
 
 In the current state, it is best to have only one product in output
 
 # Recipe edition
-Click on recipe, factory or beacon of Data tab
+Click on recipe, factory or beacon white icon of Production Block tab
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-edition.png)
 
 # Factory edition
 
 In the factory section
+
+* If u don't see the factory, check model option filter in the Options settings to display all
 
 * Choose the factory category if u can
 
@@ -96,6 +98,8 @@ In the modules list section
 
 # Beacon edition
 In the beacon section
+
+* If u don't see the beacon, check model option filter in the Options settings to display all
 
 * Choose the beacon category if u can
 
