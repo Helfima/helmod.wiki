@@ -13,6 +13,14 @@ This mod is an assistant to anticipate building your base.
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-sample.png)
 
+# Convension
+
+* Text button = Action
+
+* White icon button = Open dialog box
+
+* Yellow icon button = Automatically adds the ingredient in the product
+
 # Options
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/options-panel.png)
@@ -72,6 +80,14 @@ To get a good result, primary products of the block must be with a larger index 
 The calculation part of the overhead product, the ingredient calculation values of the same recipe with the recipe coefficients, plant and beacon and affects the amount product underneath and then switches to the lower recipe.
 
 In the current state, it is best to have only one product in output
+
+# Production Edition
+
+Click on ouput white icon
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-edition.png)
+
+Set the value and Save
 
 # Recipe edition
 Click on recipe, factory or beacon white icon of Production Block tab
