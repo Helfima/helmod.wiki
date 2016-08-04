@@ -38,6 +38,14 @@ Choose a recipe and see the result in Production Block tab
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-add.png)
 
+Now the first recipe pilot the block, it can not be deleted or moved in the list.
+
+To remove the block must be removed in the Production Line tab.
+
+To add the ingredients just use the corresponding yellow icon.
+
+To specify a quantity of production, just use the corresponding icon in the output.
+
 # Recipe edition
 Click on recipe, factory or beacon of Data tab
 
