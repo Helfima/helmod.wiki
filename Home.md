@@ -11,19 +11,19 @@ This mod is an assistant to anticipate building your base.
 * Calculate the necessary power
 * Use the module effect to compute
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-sample.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/production-block-edition.png)
 
 # Convention
 
 * Text button = Action
 
-* White icon button = Open dialog box
+* Green icon button = Open dialog box
 
 * Yellow icon button = Automatically adds the ingredient in the product
 
 # Options
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/options-panel.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/options.png)
 
 In the data table section, choose column to display in the data table (to debug)
 
@@ -32,19 +32,17 @@ Choose actived filter for recipes edition panel
 # Add recipe
 Use Planner button to open display
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-line-start.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/production-line-sample.png)
 
 Click on Add Production Block button to open Production Block Tab
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-start.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/production-block-sample.png)
 
 Click on Add a recipe to open Recipe selector
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-selector.png)
 
 Choose a recipe and see the result in Production Block tab
-
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-add.png)
 
 Now the first recipe pilot the block, it can not be deleted or moved in the list.
 
@@ -56,19 +54,15 @@ Now the first recipe pilot the block, it can not be deleted or moved in the list
 
 # Add recipe the next recipe
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-add.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/production-block-sample.png)
 
 Click the corresponding yellow icon.
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto.png)
-
-Continue to add the recipes
-
 If the ingredient is produced by several recipe, it is necessary to add the recipe manually via the recipe selector
 
-#Management Prodcution Block
+#Management Production Block
 
-![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-block-recipe-auto2.png)
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/production-block-sample.png)
 
 Some buttons appear to block production manager
 
@@ -85,16 +79,20 @@ In the current state, it is best to have only one product in output
 
 # Production Edition
 
-Click on ouput white icon
+Click on ouput green icon
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/product-edition.png)
 
 Set the value and Save
 
 # Recipe edition
-Click on recipe, factory or beacon white icon of Production Block tab
+Click on recipe, factory or beacon green icon of Production Block tab
 
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-edition.png)
+
+Click on green icon of assembler and switch assembler or module list
+
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/recipe-edition2.png)
 
 # Factory edition
 
@@ -143,6 +141,9 @@ In the modules list section
 
 # Resources tab
 ![](https://github.com/Helfima/helscreenshot/blob/master/helmod/resources-tab.png)
+
+# Power tab
+![](https://github.com/Helfima/helscreenshot/blob/master/helmod/power-tab.png)
 
 
 
